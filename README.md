@@ -1,38 +1,64 @@
-# FloRa
-An interactive project architecture and flowchart builder featuring 3D glossy tech logos, expandable nested function trees, and customizable workflow diagrams. Built with React and Vite, with portable JSON blueprints for designing, organizing, and reusing software project structures.
+# FlowForge 3D — Reusable Stage 1 Architecture Flowchart
 
-Interactive Project Architecture & Flowchart Builder
+A modular **React + Vite** mini-project for planning **Stage 1** of any software project using **glossy 3D isometric technology logos** (Java, Python, SQL, React, Node.js, Spring Boot, MongoDB, PostgreSQL, Docker, etc.) and **expandable function / sub-function trees** (e.g., `Java -> src -> controller, service, model` and `server -> ServerConfig.java, JwtFilter.java`).
 
-An interactive visual tool designed to help developers plan, design, and organize software project architectures through customizable flowcharts and hierarchical structures.
+## Run Locally
 
-Instead of writing project structures in plain text, users can visually map out technologies, modules, functions, and sub-functions using connected nodes.
+```bash
+npm install
+npm run dev
+```
 
-- Interactive Flowchart Builder:** Create and customize project structures using connected nodes and arrows.
-- 3D Glossy Tech Logos:** Visually represent technologies such as Java, Python, SQL, React, Docker, and more with attractive isometric-style logos.
-- Expandable Nested Structures:** Organize projects into multiple levels, including modules, functions, sub-functions, and smaller components.
-- Customizable Nodes:** Add technology logos, text, and different elements to represent individual components.
-- Visual Architecture Planning:** Build clear representations of software architecture, development workflows, and project dependencies.
-- Portable JSON Blueprints:** Export and reuse project structures through JSON-based blueprints.
-- Flexible Design:** Create structures ranging from simple workflows to complex, multi-level software architectures.
+Build for production:
 
- Tech Stack
-- React.js
-- Vite
-- HTML
-- CSS
-- JavaScript
-- JSON
+```bash
+npm run build
+```
 
+## Reuse in Other Projects
 
-The goal of this project is to make software architecture planning more visual, interactive, and accessible. It provides developers and students with a flexible workspace to brainstorm ideas, break down complex projects, and understand how different technologies and components connect.
+Every project architecture is represented as a portable JSON blueprint:
 
-- Advanced drag-and-drop editing.
-- More technology and framework logos.
-- Multiple diagram templates.
-- Collaboration and project sharing.
-- Import and export architecture blueprints.
-- Advanced architecture visualization.
+```json
+{
+  "name": "My Project Blueprint",
+  "description": "Stage 1 flow",
+  "nodes": [
+    {
+      "id": "node_java",
+      "techId": "java",
+      "title": "Java Backend",
+      "role": "Core REST Server",
+      "x": 420,
+      "y": 100,
+      "width": 290,
+      "treeExpanded": true,
+      "functions": [
+        {
+          "id": "fn_src",
+          "name": "src",
+          "type": "folder",
+          "expanded": true,
+          "children": [
+            { "id": "fn_ctrl", "name": "controller", "type": "folder", "children": [] }
+          ]
+        }
+      ]
+    }
+  ],
+  "edges": [
+    { "id": "e1", "source": "node_ui", "target": "node_java", "label": "REST / JSON", "style": "solid", "animated": true }
+  ]
+}
+```
 
-Designed for developers who think visually and build systematically.
-<img width="1166" height="847" alt="Screenshot 2026-12-21 141710" src="https://github.com/user-attachments/assets/d823b29e-ee37-4aba-b1e5-084b6e4ce35e" />
-<img width="1917" height="975" alt="Screenshot 2026-12-21 141625" src="https://github.com/user-attachments/assets/45ae3667-6cc6-42f3-b6f9-10c5940f5821" />
+Use **Export JSON** / **Import** in the toolbar to save a separate `.json` blueprint file per project, or copy `src/components/TechLogo3D.jsx`, `src/components/FlowCanvas.jsx`, and `src/data/techCatalog.js` directly into another React project.
+
+## Controls
+
+- **Drag** any 3D tech block from the left palette onto the canvas (or click it to add).
+- **Drag** a node's header to reposition (optional snap-to-grid).
+- **Drag** from a node's side port dot to another node's port to connect them.
+- **Double-click** any function or sub-function to rename; hover and click **+** to nest deeper.
+- **Scroll** to zoom toward the cursor; drag empty canvas to pan.
+- **Ctrl+Z / Ctrl+Y** to undo/redo; **Delete** to remove the selected node or connection.

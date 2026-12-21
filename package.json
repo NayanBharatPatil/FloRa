@@ -1,0 +1,24 @@
+{
+  "name": "project-flow-blueprint",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reusable interactive 3D tech-stack & architecture flowchart designer for planning Stage 1 of software projects.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  }
+}
