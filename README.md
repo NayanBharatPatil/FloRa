@@ -1,4 +1,4 @@
-# FlowForge 3D — Reusable Stage 1 Architecture Flowchart
+# FlowRa 3D — Reusable Stage 1 Architecture Flowchart
 
 A modular **React + Vite** mini-project for planning **Stage 1** of any software project using **glossy 3D isometric technology logos** (Java, Python, SQL, React, Node.js, Spring Boot, MongoDB, PostgreSQL, Docker, etc.) and **expandable function / sub-function trees** (e.g., `Java -> src -> controller, service, model` and `server -> ServerConfig.java, JwtFilter.java`).
 
