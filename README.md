@@ -1,5 +1,3 @@
-<img width="1917" height="1048" alt="Screenshot 2026-12-21 141625" src="https://github.com/user-attachments/assets/31ca4687-10a9-43e8-8371-af16b4c3b57f" />
-<img width="1166" height="847" alt="Screenshot 2026-12-21 141710" src="https://github.com/user-attachments/assets/e524d578-bfcb-44f3-bced-0090bf280f4d" />
 # FloRa
 An interactive project architecture and flowchart builder featuring 3D glossy tech logos, expandable nested function trees, and customizable workflow diagrams. Built with React and Vite, with portable JSON blueprints for designing, organizing, and reusing software project structures.
 
@@ -35,4 +33,6 @@ The goal of this project is to make software architecture planning more visual, 
 - Import and export architecture blueprints.
 - Advanced architecture visualization.
 
-**Designed for developers who think visually and build systematically.**
+Designed for developers who think visually and build systematically.
+<img width="1166" height="847" alt="Screenshot 2026-12-21 141710" src="https://github.com/user-attachments/assets/d823b29e-ee37-4aba-b1e5-084b6e4ce35e" />
+<img width="1917" height="975" alt="Screenshot 2026-12-21 141625" src="https://github.com/user-attachments/assets/45ae3667-6cc6-42f3-b6f9-10c5940f5821" />
